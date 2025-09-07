@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+
+
+  <header class="border-bottom py-2 small text-muted">
+    <div class="container d-flex align-items-center justify-content-between gap-3">
+      <div class="d-flex align-items-center gap-2">
+        <a href="#" class="text-decoration-none d-flex align-items-center">
+          <span class="fs-3 fw-bold text-dark">M<span class="text-danger">e</span>rto</span>
+        </a>
+      </div>
+
+      <form class="flex-grow-1 d-none d-md-flex mx-3" role="search">
+        <div class="input-group">
+          <button class="btn btn-outline-dark d-flex align-items-center gap-2" type="button">
+            <i class="fa-solid fa-bars"></i>
+            <span>Shop by Categories</span>
+          </button>
+          <input type="search" class="form-control" placeholder="Search for products" aria-label="Search" />
+          <button class="btn btn-dark" type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+      </form>
+
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" class="text-decoration-none text-dark d-flex align-items-center gap-2">
+          <i class="fa-regular fa-user"></i>
+          <span class="d-none d-lg-inline">Account</span>
+        </a>
+        <a href="#" class="text-decoration-none text-dark position-relative">
+          <i class="fa-regular fa-heart fs-5"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+        </a>
+        <a href="#" class="text-decoration-none text-dark position-relative">
+          <i class="fa-solid fa-cart-shopping fs-5"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+
+  <nav class="border-bottom">
+    <div class="container d-flex align-items-center gap-4 py-3">
+      <button class="btn btn-outline-dark d-flex align-items-center gap-2" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasCategories" aria-controls="offcanvasCategories">
+        <i class="fa-solid fa-bars"></i>
+        <span>Shop by Categories</span>
+      </button>
+
+
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasCategories"
+        aria-labelledby="offcanvasCategoriesLabel">
+        <div class="offcanvas-header bg-dark text-white">
+          <h5 class="offcanvas-title" id="offcanvasCategoriesLabel">SHOP BY CATEGORIES</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+            aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-shirt me-2"></i> Fashion</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-mobile-screen me-2"></i> Phone & Tablet</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-laptop me-2"></i> Laptop & Computer</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-tv me-2"></i> TV, Audio – Video</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-camera me-2"></i> Camera & Photo</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-couch me-2"></i> Home & Decor</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-heart me-2"></i> Beauty & Health</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-gamepad me-2"></i> Game Accessories</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-car me-2"></i> Autopart</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <ul class="nav gap-3">
+        <li class="nav-item"><a class="nav-link text-dark" href="./index.html">Homepages</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="./Shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="./Product.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#">Pages</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#">About us</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#">Blog</a></li>
+      </ul>
+      <div class="ms-auto small text-muted">Recently viewed ▾</div>
+    </div>
+  </nav>
+
+
+  <div class="container my-4">
+
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Shop</li>
+      </ol>
+    </nav>
+
+    <div class="row">
+
+      <div class="col-md-3 filter-sidebar">
+
+        <h6 class="fw-bold mb-3">Colors</h6>
+        <div class="d-flex flex-column gap-2">
+          <div class="form-check d-flex align-items-center">
+            <input class="form-check-input me-2" type="checkbox" id="colorBlack">
+            <label class="form-check-label d-flex align-items-center w-100" for="colorBlack">
+              <span class="color-box" style="background:black"></span> Black <span class="ms-auto text-muted">95</span>
+            </label>
+          </div>
+          <div class="form-check d-flex align-items-center">
+            <input class="form-check-input me-2" type="checkbox" id="colorBlue">
+            <label class="form-check-label d-flex align-items-center w-100" for="colorBlue">
+              <span class="color-box" style="background:#5DADE2"></span> Blue <span class="ms-auto text-muted">11</span>
+            </label>
+          </div>
+          <div class="form-check d-flex align-items-center">
+            <input class="form-check-input me-2" type="checkbox" id="colorRed">
+            <label class="form-check-label d-flex align-items-center w-100" for="colorRed">
+              <span class="color-box" style="background:red"></span> Red <span class="ms-auto text-muted">18</span>
+            </label>
+          </div>
+          <div class="form-check d-flex align-items-center">
+            <input class="form-check-input me-2" type="checkbox" id="colorGreen">
+            <label class="form-check-label d-flex align-items-center w-100" for="colorGreen">
+              <span class="color-box" style="background:green"></span> Green <span class="ms-auto text-muted">22</span>
+            </label>
+          </div>
+          <div class="form-check d-flex align-items-center">
+            <input class="form-check-input me-2" type="checkbox" id="colorYellow">
+            <label class="form-check-label d-flex align-items-center w-100" for="colorYellow">
+              <span class="color-box" style="background:yellow"></span> Yellow <span class="ms-auto text-muted">9</span>
+            </label>
+          </div>
+        </div>
+
+        <hr>
+
+
+
+
+        <h6 class="fw-bold mb-3">Brands</h6>
+        <div class="brand-list">
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandNike"><label
+              class="form-check-label" for="brandNike">Nike</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandAdidas"><label
+              class="form-check-label" for="brandAdidas">Adidas</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandPuma"><label
+              class="form-check-label" for="brandPuma">Puma</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandReebok"><label
+              class="form-check-label" for="brandReebok">Reebok</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandApple"><label
+              class="form-check-label" for="brandApple">Apple</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandSamsung"><label
+              class="form-check-label" for="brandSamsung">Samsung</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandSony"><label
+              class="form-check-label" for="brandSony">Sony</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandAsus"><label
+              class="form-check-label" for="brandAsus">Asus</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandDell"><label
+              class="form-check-label" for="brandDell">Dell</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandHP"><label
+              class="form-check-label" for="brandHP">HP</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandLG"><label
+              class="form-check-label" for="brandLG">LG</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandLenovo"><label
+              class="form-check-label" for="brandLenovo">Lenovo</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandAmazon"><label
+              class="form-check-label" for="brandAmazon">Amazon Basics</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandGucci"><label
+              class="form-check-label" for="brandGucci">Gucci</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandZara"><label
+              class="form-check-label" for="brandZara">Zara</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandH&M"><label
+              class="form-check-label" for="brandH&M">H&M</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandUnderArmour"><label
+              class="form-check-label" for="brandUnderArmour">Under Armour</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="brandNewBalance"><label
+              class="form-check-label" for="brandNewBalance">New Balance</label></div>
+        </div>
+
+        <hr>
+
+        <!-- Size -->
+        <h6 class="fw-bold mb-3">Size</h6>
+        <div class="d-flex flex-column gap-1">
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="sizeUS8"><label
+              class="form-check-label" for="sizeUS8">US 8 <span class="text-muted">(1)</span></label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="sizeUS9"><label
+              class="form-check-label" for="sizeUS9">US 9 <span class="text-muted">(1)</span></label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="sizeS"><label
+              class="form-check-label" for="sizeS">S <span class="text-muted">(7)</span></label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="sizeM"><label
+              class="form-check-label" for="sizeM">M <span class="text-muted">(10)</span></label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="sizeL"><label
+              class="form-check-label" for="sizeL">L <span class="text-muted">(10)</span></label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="sizeXL"><label
+              class="form-check-label" for="sizeXL">XL <span class="text-muted">(9)</span></label></div>
+        </div>
+
+        <hr>
+
+
+        <h6 class="fw-bold mb-3">Storage Capacity</h6>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="cap128"><label
+            class="form-check-label" for="cap128">128 GB <span class="text-muted">(1)</span></label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="cap64"><label
+            class="form-check-label" for="cap64">64 GB <span class="text-muted">(1)</span></label></div>
+
+        <hr>
+
+
+        <h6 class="fw-bold mb-3">Customer Rating</h6>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="rate5">
+          <label class="form-check-label" for="rate5">
+            <span class="rating-stars">★★★★★</span> <span class="text-muted">(82)</span>
+          </label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="rate4">
+          <label class="form-check-label" for="rate4">
+            <span class="rating-stars">★★★★☆</span> <span class="text-muted">(40)</span>
+          </label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="rate3">
+          <label class="form-check-label" for="rate3">
+            <span class="rating-stars">★★★☆☆</span> <span class="text-muted">(4)</span>
+          </label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="rate2">
+          <label class="form-check-label" for="rate2">
+            <span class="rating-stars">★★☆☆☆</span> <span class="text-muted">(4)</span>
+          </label>
+        </div>
+      </div>
+
+
+      <div class="col-md-9">
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span>Showing 1–10 of 210 results</span>
+          <div class="d-flex align-items-center gap-2">
+            <select class="form-select form-select-sm w-auto">
+              <option>Sort by latest</option>
+              <option>Sort by price: low to high</option>
+              <option>Sort by price: high to low</option>
+            </select>
+            <div class="btn-group btn-group-sm">
+              <button class="btn btn-outline-dark active"><i class="fa-solid fa-grip"></i></button>
+              <button class="btn btn-outline-dark"><i class="fa-solid fa-list"></i></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="row g-3">
+
+          <div class="col-md-4">
+            <a href="./Product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop1.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop2.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop3.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop4.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop5.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop6.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop7.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/furniture.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/Eyeshadow.jpeg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop1.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop1.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop1.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+          <div class="col-md-4">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="card product-card position-relative">
+              <span class="badge-hot">HOT</span>
+              <img src="./images/shop1.jpg" class="card-img-top" alt="Product">
+              <div class="card-body">
+                <h6 class="card-title">products</h6>
+                <p class="card-text fw-bold">$148</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-dark flex-grow-1">
+                    <i class="fa-solid fa-cart-shopping me-1"></i> Add to Cart
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+
+
+        <nav class="mt-4">
+          <ul class="pagination justify-content-center">
+            <li class="page-item disabled"><a class="page-link">Previous</a></li>
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">Next</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+
+  <button id="backToTop">&#8679;</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+<footer class="bg-dark text-light pt-5">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+        <h3 class="fw-bold">Merto</h3>
+        <p>29 SE 2nd Ave, Miami<br>Florida 33131, United States</p>
+        <p><i class="fa fa-envelope me-2"></i> info@example.com</p>
+        <p><strong>(+92) 3942 7879</strong></p>
+      </div>
+
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">SHOPPING</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Wishlist</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Shop by Brand</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Offers</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Track order</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Size Guide</a></li>
+        </ul>
+      </div>
+
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">INFORMATION</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Track Order</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Shipping & Returns</a></li>
+          <li><a href="#" class="text-light text-decoration-none">About us</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Help</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Gift Cards</a></li>
+        </ul>
+      </div>
+
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">ACCOUNT</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Cart</a></li>
+          <li><a href="#" class="text-light text-decoration-none">My account</a></li>
+          <li><a href="#" class="text-light text-decoration-none">My orders</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Wishlist</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Affiliate Program</a></li>
+        </ul>
+      </div>
+
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Let’s keep in touch</h6>
+        <form class="d-flex mb-2">
+          <input type="email" class="form-control" placeholder="Enter your email">
+          <button class="btn btn-outline-light ms-2">&rarr;</button>
+        </form>
+        <div>
+          <a href="#" class="text-light me-2"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="row text-center border-top border-secondary pt-3 mt-3">
+      <div class="col-md-4">Didn’t find what you were looking for? <a href="./contact.html" class="text-light">Contact
+          Us</a></div>
+      <div class="col-md-4">How can we help you today? <a href="#" class="text-light">Help Center</a></div>
+      <div class="col-md-4">We’d love to hear what you think! <a href="#" class="text-light">Give Feedback</a></div>
+    </div>
+
+
+    <div class="text-center py-3">
+      <img src="./images/payment-icons-1.png" alt="payment" height="30">
+    </div>
+
+    <p class="text-center small text-muted mb-0">Copyright © Merto. All Rights Reserved</p>
+  </div>
+</footer>
+
+</html>

@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merto - Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/all.min.css">
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+
+  <header class="border-bottom py-2 small text-muted">
+    <div class="container d-flex align-items-center justify-content-between gap-3">
+      <div class="d-flex align-items-center gap-2">
+        <a href="#" class="text-decoration-none d-flex align-items-center">
+          <span class="fs-3 fw-bold text-dark">M<span class="text-danger">e</span>rto</span>
+        </a>
+      </div>
+
+      <div class="d-none d-lg-flex align-items-center gap-3">
+        <i class="fa-regular fa-circle-phone"></i>
+        <div>
+          <div>Contact us 24/7</div>
+          <a href="tel:+9239427879" class="text-decoration-none text-dark fw-semibold">(+92) 3942 7879</a>
+        </div>
+      </div>
+
+      <form class="flex-grow-1 d-none d-md-flex mx-3" role="search">
+        <div class="input-group">
+          <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false">All Categories</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">All Categories</a></li>
+            <li><a class="dropdown-item" href="#">Beauty</a></li>
+            <li><a class="dropdown-item" href="#">Fashion</a></li>
+            <li><a class="dropdown-item" href="#">Electronics</a></li>
+          </ul>
+          <input type="search" class="form-control" placeholder="Search for products" aria-label="Search" />
+          <button class="btn btn-dark" type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+      </form>
+
+      <div class="d-flex align-items-center gap-3">
+        <div class="d-none d-md-flex align-items-center gap-2">
+          <i class="fa-solid fa-flag"></i>
+          <span>English</span>
+        </div>
+        <div class="d-none d-md-flex align-items-center gap-2">
+          <i class="fa-solid fa-dollar-sign"></i>
+          <span>USD</span>
+        </div>
+        <a href="#" class="text-decoration-none text-dark d-flex align-items-center gap-2">
+          <i class="fa-regular fa-user"></i>
+          <span class="d-none d-lg-inline">Account</span>
+        </a>
+        <a href="#" class="text-decoration-none text-dark position-relative">
+          <i class="fa-regular fa-heart fs-5"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+        </a>
+        <a href="#" class="text-decoration-none text-dark position-relative">
+          <i class="fa-solid fa-cart-shopping fs-5"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+
+  <nav class="border-bottom">
+    <div class="container d-flex align-items-center gap-4 py-3">
+      <button class="btn btn-outline-dark d-flex align-items-center gap-2" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasCategories" aria-controls="offcanvasCategories">
+        <i class="fa-solid fa-bars"></i>
+        <span>Shop by Categories</span>
+      </button>
+
+
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasCategories"
+        aria-labelledby="offcanvasCategoriesLabel">
+        <div class="offcanvas-header bg-dark text-white">
+          <h5 class="offcanvas-title" id="offcanvasCategoriesLabel">SHOP BY CATEGORIES</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+            aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-shirt me-2"></i> Fashion</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-mobile-screen me-2"></i> Phone & Tablet</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-laptop me-2"></i> Laptop & Computer</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-tv me-2"></i> TV, Audio – Video</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-camera me-2"></i> Camera & Photo</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-couch me-2"></i> Home & Decor</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-heart me-2"></i> Beauty & Health</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-gamepad me-2"></i> Game Accessories</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="fa-solid fa-car me-2"></i> Autopart</div>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <ul class="nav gap-3">
+        <li class="nav-item"><a class="nav-link text-dark" href="#">Homepages</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="./Shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="./Product.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#">Pages</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#">About us</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#">Blog</a></li>
+      </ul>
+      <div class="ms-auto small text-muted">Recently viewed ▾</div>
+    </div>
+  </nav>
+
+
+  <main class="py-4">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-lg-8">
+          <div class="hero-main position-relative overflow-hidden rounded-3 p-5 text-white d-flex align-items-end"
+            style="min-height:420px; background-image:url('./images/6v2-scaled.webp'); background-size:cover; background-position:center;">
+            <div>
+              <div class="text-uppercase fw-semibold small">Up To 40% off</div>
+              <h1 class="display-5 fw-bold mb-3">Body Lotion<br>spf lab 50+<br>PA++++</h1>
+              <a href="#" class="btn btn-dark px-4">Shop Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 d-flex flex-column gap-3">
+          <div class="promo-card rounded-3 p-4 text-dark d-flex flex-column justify-content-end"
+            style="min-height:200px; background-image:url('./images/cosmetics.jpg'); background-size:cover; background-position:center;">
+            <div class="small text-uppercase fw-semibold mb-2">Black Friday</div>
+            <h3 class="fw-bold">Big Sale<br>Eyeshadow</h3>
+            <p class="small mb-3">Over +100 items</p>
+            <a class="btn btn-outline-dark btn-sm bg-white" href="#">Shop Now</a>
+          </div>
+
+          <div
+            class="promo-card rounded-3 p-4 text-dark d-flex align-items-end justify-content-between position-relative"
+            style="min-height:200px; background-image:url('./images/blog-1.jpg'); background-size:cover; background-position:center;">
+            <div>
+              <div class="small text-uppercase fw-semibold mb-2">New Collection</div>
+              <h4 class="fw-bold mb-2">Puffer Jacket<br>30% off</h4>
+              <p class="small mb-3">Best jacket in year</p>
+              <a class="btn btn-outline-dark btn-sm bg-white" href="#">Shop Now</a>
+            </div>
+            <span class="badge bg-danger fs-6">$29</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <section class="py-5 border-top border-bottom">
+    <div class="container">
+      <div class="row text-center g-4 mb-4">
+        <div class="col-md-3">
+          <i class="fa-solid fa-truck fs-2 mb-2 text-muted"></i>
+          <h6 class="fw-bold">Fast, Free Shipping</h6>
+          <small class="text-muted">On order over $50</small>
+        </div>
+        <div class="col-md-3">
+          <i class="fa-regular fa-clock fs-2 mb-2 text-muted"></i>
+          <h6 class="fw-bold">Next Day Delivery</h6>
+          <small class="text-muted">Free– spend over $99</small>
+        </div>
+        <div class="col-md-3">
+          <i class="fa-regular fa-circle-check fs-2 mb-2 text-muted"></i>
+          <h6 class="fw-bold">Low Price Guarantee</h6>
+          <small class="text-muted">We offer competitive prices</small>
+        </div>
+        <div class="col-md-3">
+          <i class="fa-regular fa-thumbs-up fs-2 mb-2 text-muted"></i>
+          <h6 class="fw-bold">Quality Guarantee</h6>
+          <small class="text-muted">We Guarantee Our Products</small>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between flex-wrap gap-3 text-center">
+        <div>
+          <img src="./images/images.jpeg" class="rounded-circle bg-light p-3" width="120" />
+          <p class="mt-2">Headphones</p>
+        </div>
+        <div>
+          <img src="./images/images.jpeg" class="rounded-circle bg-light p-3" width="120" />
+          <p class="mt-2">HandBags</p>
+        </div>
+        <div>
+          <img src="./images/images.jpeg" class="rounded-circle bg-light p-3" width="120" />
+          <p class="mt-2">Smartphone</p>
+        </div>
+        <div>
+          <img src="./images/images.jpeg" class="rounded-circle bg-light p-3" width="120" />
+          <p class="mt-2">Home & Decor</p>
+        </div>
+        <div>
+          <img src="./images/images.jpeg" class="rounded-circle bg-light p-3" width="120" />
+          <p class="mt-2 ">Makeup</p>
+        </div>
+        <div>
+          <img src="./images/images.jpeg" class="rounded-circle bg-light p-3" width="120" />
+          <p class="mt-2">Autopart</p>
+        </div>
+        <div>
+          <img src="./images/images.jpeg" class="rounded-circle bg-light p-3" width="120" />
+          <p class="mt-2">Laptop & Computer</p>
+        </div>
+        <div>
+          <img src="./images/images.jpeg" class="rounded-circle bg-light p-3" width="120" />
+          <p class="mt-2">Fashion</p>
+        </div>
+      </div>
+
+      <div class="alert alert-light border mt-4 text-center fw-semibold">
+        Super discount for your <span class="text-dark">first purchase</span>
+        <span class="text-danger">COUPON25</span> Use discount code in the checkout!
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <section class="container my-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="fw-bold">Flash Deals</h2>
+      <div class="d-flex align-items-center gap-3">
+        <span class="fw-semibold">Ends in</span>
+        <div id="countdown" class="bg-dark text-white px-3 py-1 rounded fw-bold">
+          03 : 28 : 35
+        </div>
+        <a href="#" class="text-decoration-underline text-dark">See All Products</a>
+      </div>
+    </div>
+
+
+    <div id="flashDealsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-inner">
+
+
+        <div class="carousel-item active">
+          <div class="row g-3">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 position-relative shadow-sm">
+                <span class="badge bg-danger position-absolute top-0 start-0 m-2">-33%</span>
+                <img src="./images/furniture.jpg" class="card-img-top p-3" alt="Clock">
+                <div class="card-body text-center">
+                  <h6 class="card-title">14-inch Fashion Wall Clock</h6>
+                  <p class="fw-bold mb-1">$50 <span class="text-muted text-decoration-line-through">$75</span></p>
+                  <div class="text-warning">★★★★☆</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <a href="product.html" class="stretched-link"></a>
+              <div class="card h-100 position-relative shadow-sm">
+                <span class="badge bg-danger position-absolute top-0 start-0 m-2">-37%</span>
+                <img src="./images/cosmetics.jpg" class="card-img-top p-3" alt="Powder">
+                <div class="card-body text-center">
+                  <h6 class="card-title">Translucent Compact Powder</h6>
+                  <p class="fw-bold mb-1">$9 <span class="text-muted text-decoration-line-through">$14</span></p>
+                  <div class="text-warning">★★★★☆</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <a href="product.html" class="stretched-link"></a>
+              <div class="card h-100 position-relative shadow-sm">
+                <span class="badge bg-danger position-absolute top-0 start-0 m-2">-17%</span>
+                <img src="./images/shop5.jpg" class="card-img-top p-3" alt="Lipstick">
+                <div class="card-body text-center">
+                  <h6 class="card-title">Allure Luminous Lipstick</h6>
+                  <p class="fw-bold mb-1">$20 <span class="text-muted text-decoration-line-through">$24</span></p>
+                  <div class="text-warning">★★★★★</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <a href="product.html" class="stretched-link"></a>
+              <div class="card h-100 position-relative shadow-sm">
+                <span class="badge bg-danger position-absolute top-0 start-0 m-2">-37%</span>
+                <img src="./images/shop3.jpg" class="card-img-top p-3" alt="T-Shirt">
+                <div class="card-body text-center">
+                  <h6 class="card-title">Tonga on T-Shirt</h6>
+                  <p class="fw-bold mb-1">$43</p>
+                  <div class="text-warning">★★★★☆</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="carousel-item">
+          <div class="row g-3">
+            <a href="product.html" class="stretched-link"></a>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 position-relative shadow-sm">
+                <span class="badge bg-danger position-absolute top-0 start-0 m-2">-25%</span>
+                <img src="./images/HandBags.jpeg" class="card-img-top p-3" alt="HandBag">
+                <div class="card-body text-center">
+                  <h6 class="card-title">Makeup Brushes Set</h6>
+                  <p class="fw-bold mb-1">$19 <span class="text-muted text-decoration-line-through">$30</span></p>
+                  <div class="text-warning">★★★★★</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <a href="product.html" class="stretched-link"></a>
+              <div class="card h-100 position-relative shadow-sm">
+                <span class="badge bg-danger position-absolute top-0 start-0 m-2">-40%</span>
+                <img src="./images/shop2.jpg" class="card-img-top p-3" alt="Shoes">
+                <div class="card-body text-center">
+                  <h6 class="card-title">Sport Running Shoes</h6>
+                  <p class="fw-bold mb-1">$60 <span class="text-muted text-decoration-line-through">$100</span></p>
+                  <div class="text-warning">★★★★☆</div>
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+
+      </div>
+
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#flashDealsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#flashDealsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </section>
+
+
+
+  <div class="row g-3">
+    <div class="col-md-4">
+      <div class="position-relative rounded overflow-hidden shadow-sm">
+        <img src="./images/car.jpeg" class="img-fluid w-100" alt="Car Sale">
+        <div class="position-absolute top-0 start-0 p-3 text-white fw-bold">
+          SALE 10% OFF <br> TIRES MICHELIN
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="position-relative rounded overflow-hidden shadow-sm">
+        <img src="./images/sofa2.jpeg" class="img-fluid w-100" alt="Sofa">
+        <div class="position-absolute top-0 start-0 p-3 text-dark">
+          <span class="text-uppercase small fw-bold text-warning">New Collection</span>
+          <h5 class="fw-bold">Sofa Crafted in UK</h5>
+          <a href="#" class="text-dark text-decoration-underline">Shop now →</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="position-relative rounded overflow-hidden shadow-sm">
+        <img src="./images/beauty.jpeg" class="img-fluid w-100" alt="Beauty">
+        <div class="position-absolute top-0 start-0 p-3 text-white fw-bold">
+          <h5>Steals under $25</h5>
+          <span>Beauty</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+  <div class="container py-5">
+    <h2 class="fw-bold mb-4">New arrivals</h2>
+    <div class="row g-4">
+
+
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card">
+          <a href="product.html" class="stretched-link"></a>
+          <div class="position-relative">
+            <img src="./images/shop8.jpg" class="card-img-top" alt="Nike Shoes">
+            <div class="overlay d-flex justify-content-center align-items-center">
+              <button class="btn btn-dark me-2"><i class="fa-solid fa-cart-plus"></i> Add to cart</button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-rotate"></i></button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-magnifying-glass"></i></button>
+              <button class="btn btn-outline-light"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">Nike Air Max Unisex SYSTM Men Sneaker Shoes</h6>
+            <p class="fw-bold">$148</p>
+            <div class="text-warning">★★★★☆</div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card">
+          <a href="product.html" class="stretched-link"></a>
+          <div class="position-relative">
+            <img src="./images/shop8.jpg" class="card-img-top" alt="Nike Shoes">
+            <div class="overlay d-flex justify-content-center align-items-center">
+              <button class="btn btn-dark me-2"><i class="fa-solid fa-cart-plus"></i> Add to cart</button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-rotate"></i></button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-magnifying-glass"></i></button>
+              <button class="btn btn-outline-light"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">Nike Air Max Unisex SYSTM Men Sneaker Shoes</h6>
+            <p class="fw-bold">$148</p>
+            <div class="text-warning">★★★★☆</div>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card">
+          <a href="product.html" class="stretched-link"></a>
+          <div class="position-relative">
+            <img src="./images/shop8.jpg" class="card-img-top" alt="Nike Shoes">
+            <div class="overlay d-flex justify-content-center align-items-center">
+              <button class="btn btn-dark me-2"><i class="fa-solid fa-cart-plus"></i> Add to cart</button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-rotate"></i></button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-magnifying-glass"></i></button>
+              <button class="btn btn-outline-light"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">Nike Air Max Unisex SYSTM Men Sneaker Shoes</h6>
+            <p class="fw-bold">$148</p>
+            <div class="text-warning">★★★★☆</div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card">
+          <a href="product.html" class="stretched-link"></a>
+          <div class="position-relative">
+            <img src="./images/shop8.jpg" class="card-img-top" alt="Nike Shoes">
+            <div class="overlay d-flex justify-content-center align-items-center">
+              <button class="btn btn-dark me-2"><i class="fa-solid fa-cart-plus"></i> Add to cart</button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-rotate"></i></button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-magnifying-glass"></i></button>
+              <button class="btn btn-outline-light"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">Nike Air Max Unisex SYSTM Men Sneaker Shoes</h6>
+            <p class="fw-bold">$148</p>
+            <div class="text-warning">★★★★☆</div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4 col-lg-3">
+        <a href="product.html" class="stretched-link"></a>
+        <div class="card product-card">
+          <div class="position-relative">
+            <img src="./images/shop8.jpg" class="card-img-top" alt="Nike Shoes">
+            <div class="overlay d-flex justify-content-center align-items-center">
+              <button class="btn btn-dark me-2"><i class="fa-solid fa-cart-plus"></i> Add to cart</button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-rotate"></i></button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-magnifying-glass"></i></button>
+              <button class="btn btn-outline-light"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">Nike Air Max Unisex SYSTM Men Sneaker Shoes</h6>
+            <p class="fw-bold">$148</p>
+            <div class="text-warning">★★★★☆</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-lg-3">
+        <div class="card product-card">
+          <a href="product.html" class="stretched-link"></a>
+          <div class="position-relative">
+            <img src="./images/shop8.jpg" class="card-img-top" alt="Nike Shoes">
+            <div class="overlay d-flex justify-content-center align-items-center">
+              <button class="btn btn-dark me-2"><i class="fa-solid fa-cart-plus"></i> Add to cart</button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-rotate"></i></button>
+              <button class="btn btn-outline-light me-2"><i class="fa-solid fa-magnifying-glass"></i></button>
+              <button class="btn btn-outline-light"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">Nike Air Max Unisex SYSTM Men Sneaker Shoes</h6>
+            <p class="fw-bold">$148</p>
+            <div class="text-warning">★★★★☆</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+  </section>
+
+  <div class="container my-5">
+    <a href="product.html" class="stretched-link"></a>
+    <div class="row align-items-center">
+
+      <div class="col-md-6 text-center">
+        <div class="product-img">
+          <img id="mainImage" src="./images/hoodie2.webp" class="img-fluid border rounded" alt="Hoodie">
+          <span class="discount-badge">-30%</span>
+        </div>
+      </div>
+
+
+      <div class="col-md-6">
+        <div class="card shadow-sm p-4">
+          <a href="product.html" class="stretched-link"></a>
+          <h4 class="fw-bold">Athletics Embroidered Relaxed Hoodie</h4>
+          <ul class="list-unstyled mt-3 mb-4">
+            <li>✔ 64% cotton, 36% polyester</li>
+            <li>✔ Do not dry clean</li>
+            <li>✔ Machine wash</li>
+          </ul>
+          <div class="mb-3">
+            <span class="fs-3 fw-bold">$89</span>
+            <span class="text-muted text-decoration-line-through">$120</span>
+          </div>
+
+
+          <div class="product-thumbs d-flex gap-2 mb-3">
+            <img src="./images/hoodie2.webp" class="thumb-img active" onclick="changeImage(this)">
+            <img src="./images/hoodie3.webp" class="thumb-img" onclick="changeImage(this)">
+            <img src="./images/hoodie4.webp" class="thumb-img" onclick="changeImage(this)">
+            <img src="./images/hoodie5.webp" class="thumb-img" onclick="changeImage(this)">
+          </div>
+
+          <button class="btn btn-dark w-100">BUY NOW</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="container my-5">
+    <h2 class="fw-bold mb-4">From Our Blog</h2>
+    <div class="row g-4">
+
+
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100 blog-card">
+          <img src="./images/blog-1.jpg" class="card-img-top" alt="Blog 1">
+          <div class="card-body">
+            <small class="text-uppercase text-muted">Beauty & Fashion — By Myoui Mina</small>
+            <h5 class="card-title mt-2 fw-bold">Weekday Outfit Inspiration for All Occasions</h5>
+            <p class="card-text text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec porta et nisi
+              at sodales.</p>
+            <a href="#" class="btn btn-outline-dark">Read More</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100 blog-card">
+          <img src="./images/blog-2.jpg" class="card-img-top" alt="Blog 2">
+          <div class="card-body">
+            <small class="text-uppercase text-muted">Cosmetics — By Myoui Mina</small>
+            <h5 class="card-title mt-2 fw-bold">100% Pure & Natural Sage Essential Oil</h5>
+            <p class="card-text text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec porta et nisi
+              at sodales.</p>
+            <a href="#" class="btn btn-outline-dark">Read More</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100 blog-card">
+          <img src="./images/blog-3.jpg" class="card-img-top" alt="Blog 3">
+          <div class="card-body">
+            <small class="text-uppercase text-muted">Electronics — By Myoui Mina</small>
+            <h5 class="card-title mt-2 fw-bold">Tips for Cleaning Desktop & Laptop</h5>
+            <p class="card-text text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec porta et nisi
+              at sodales.</p>
+            <a href="#" class="btn btn-outline-dark">Read More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <section class="bg-light py-5 text-center">
+    <div class="container">
+      <h4 class="mb-3">Looking for something else?</h4>
+      <form class="d-flex justify-content-center mb-3" style="max-width: 500px; margin:auto;">
+        <input type="text" class="form-control" placeholder="Search for products...">
+        <button class="btn btn-dark ms-2"><i class="fa fa-search"></i></button>
+      </form>
+      <div class="text-muted">
+        <a href="#" class="text-decoration-none text-dark mx-2">smartphone</a> |
+        <a href="#" class="text-decoration-none text-dark mx-2">tablet</a> |
+        <a href="#" class="text-decoration-none text-dark mx-2">controller</a> |
+        <a href="#" class="text-decoration-none text-dark mx-2">furniture</a> |
+        <a href="#" class="text-decoration-none text-dark mx-2">laptop</a> |
+        <a href="#" class="text-decoration-none text-dark mx-2">playstation</a> |
+        <a href="#" class="text-decoration-none text-dark mx-2">womens fashion</a> |
+        <a href="#" class="text-decoration-none text-dark mx-2">home & decor</a> |
+        <a href="#" class="text-decoration-none text-dark mx-2">camera</a>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+  <button id="backToTop">&#8679;</button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/all.min.js"></script>
+  <script src="./js/ٍscript.js"></script>
+</body>
+<footer class="bg-dark text-light pt-5">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+        <h3 class="fw-bold">Merto</h3>
+        <p>29 SE 2nd Ave, Miami<br>Florida 33131, United States</p>
+        <p><i class="fa fa-envelope me-2"></i> info@example.com</p>
+        <p><strong>(+92) 3942 7879</strong></p>
+      </div>
+
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">SHOPPING</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Wishlist</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Shop by Brand</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Offers</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Track order</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Size Guide</a></li>
+        </ul>
+      </div>
+
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">INFORMATION</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Track Order</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Shipping & Returns</a></li>
+          <li><a href="#" class="text-light text-decoration-none">About us</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Help</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Gift Cards</a></li>
+        </ul>
+      </div>
+
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">ACCOUNT</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Cart</a></li>
+          <li><a href="#" class="text-light text-decoration-none">My account</a></li>
+          <li><a href="#" class="text-light text-decoration-none">My orders</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Wishlist</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Affiliate Program</a></li>
+        </ul>
+      </div>
+
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Let’s keep in touch</h6>
+        <form class="d-flex mb-2">
+          <input type="email" class="form-control" placeholder="Enter your email">
+          <button class="btn btn-outline-light ms-2">&rarr;</button>
+        </form>
+        <div>
+          <a href="#" class="text-light me-2"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="row text-center border-top border-secondary pt-3 mt-3">
+      <div class="col-md-4">Didn’t find what you were looking for? <a href="./contact.html" class="text-light">Contact
+          Us</a></div>
+      <div class="col-md-4">How can we help you today? <a href="#" class="text-light">Help Center</a></div>
+      <div class="col-md-4">We’d love to hear what you think! <a href="#" class="text-light">Give Feedback</a></div>
+    </div>
+
+
+    <div class="text-center py-3">
+      <img src="./images/payment-icons-1.png" alt="payment" height="30">
+    </div>
+
+    <p class="text-center small text-muted mb-0">Copyright © Merto. All Rights Reserved</p>
+  </div>
+</footer>
+
+</html>
